@@ -1,0 +1,11 @@
+# WebContainer only supports Python standard library
+# The following packages would be needed for a full implementation:
+# aiogram==3.1.1
+# asyncpg==0.29.0
+# sqlalchemy==2.0.23
+# alembic==1.12.1
+# python-dotenv==1.0.0
+# cryptography==41.0.7
+# python-telegram-bot==20.7
+
+# For WebContainer demo, we'll use only standard library modules
